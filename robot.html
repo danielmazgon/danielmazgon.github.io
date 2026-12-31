@@ -1,0 +1,17 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vine Pruning Robot · Mazgon</title><meta name="description" content="How I built a Unity simulation and a Linux control system for a vine pruning robot at the Bay Zoltán Research Institute."><link rel="stylesheet" href="site.css"></head>
+<body class="robot"><a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap top"><a class="lockup a" href="robot.html"><img src="marks/robot-a.svg" alt=""><span>Vine Pruning<br><em>Robot</em></span></a>
+<button aria-label="Menu" aria-expanded="false" aria-controls="tabs" onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')==='false')"><svg width="26" height="26" viewBox="0 0 26 26" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6H23M3 13H23M3 20H23"/></svg></button><nav id="tabs" aria-label="Portfolio"><a href="index.html">About Me</a><a href="odin.html">ODIN</a><a href="avatar.html">Avatar 3D</a><a href="robot.html" aria-current="page">Vine Pruning Robot</a></nav></div></header>
+<main id="main" class="wrap"><section class="cover"><div><div class="label">Research project · 2023</div><h1>Vine Pruning<br>Robot<span>.</span></h1><p class="lead">At the Bay Zoltán Research Institute, I built the Unity simulation for a vine pruning robot and developed the Linux software that controlled the real robotic arm. This was also the subject of my bachelor’s thesis at the University of Miskolc.</p></div><img class="arm" src="arm.webp" alt="The robotic arm from my thesis presentation"></section>
+<section class="story" id="demo"><h2>The arm in action<span>.</span></h2><div><video controls playsinline preload="none" poster="demo.jpg" src="demo.mp4" aria-label="Silent video of the robotic arm in Unity from two angles"></video><p class="caption">The video shows the arm reaching each target in Unity from two different camera angles.</p>
+<h3>Modelling the vine and the robot</h3>
+<p>I used photos to create a 3D model of a grapevine. In Blender, I separated the canes from the trunk so I could work with each one individually. I then imported the vine into Unity and set up a virtual copy of the five-axis igus robotic arm.</p>
+<h3>Planning the arm’s movements on Linux</h3>
+<p>I set up ROS 2 and MoveIt 2 on Linux. I wrote a program to receive the target position from Unity. MoveIt 2 then calculated a path for the arm to reach that point.</p>
+<h3>Connecting Unity to Linux</h3>
+<p>I wrote a C# script in Unity to send the target coordinates to Linux. The script used the angles it received in return to move each joint of the virtual arm. Once the arm reached its target, the script sent the next set of coordinates.</p>
+<h3>Controlling the real arm</h3>
+<p>Unity and the real robot use different coordinate systems. I converted the coordinates and worked out how much distance one unit in Unity represented in the real world. This allowed the real arm to follow the same path as the virtual one.</p>
+<h3>Teaching AI to recognise parts of a grapevine</h3>
+<p>I worked with winemakers to decide how to label each part of the vine. I then marked those parts by hand in a large collection of photos. A colleague and I used the labelled images to train the AI model.</p></div></section></main>
+</body></html>
