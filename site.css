@@ -77,7 +77,7 @@ body{--paper:#0c1012;--ink:#f4f6f5;--sub:#bbc5c7;--line:#283134;--pop:#66dfc4}
 .profile{display:flex;align-items:center;gap:22px}
 .profile h2{padding:0;font-size:clamp(2rem,3.2vw,3.3rem)}
 .portrait{order:-1;flex:none;width:clamp(100px,9vw,132px);aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px #68b7ad48}
-.portrait img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 2%;transform:rotate(7deg) translate(9%,10%) scale(1.48)}
+.portrait img{width:100%;height:100%;display:block;object-fit:cover;object-position:center top;transform-origin:center top;transform:scale(1.48)}
 @media(max-width:940px){.odinmark img{width:38px}.odinmark{font-size:1.15rem}.profile{gap:14px}.profile h2{font-size:1.85rem}}
 @media(max-width:800px){.index .cover{padding:42px 0;gap:25px}.index .cover h1{font-size:clamp(2rem,12.5vw,4.6rem);letter-spacing:-.06em;margin-top:22px}.index h1 br{display:none}.portrait{width:96px}.profile h2{font-size:clamp(1.6rem,7.5vw,2.4rem)}}
 
