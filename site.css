@@ -123,7 +123,7 @@ body{--paper:#0c1012;--ink:#f4f6f5;--sub:#bbc5c7;--line:#283134;--pop:#66dfc4}
 @media(min-width:801px){.index .cover>div:last-child{display:grid;justify-items:center}.index .lead{text-align:center}.index .cover{padding:65px 0}}
 @media(max-width:800px){.contact{margin-inline:auto}}
 .index .top{justify-content:center}
-.signature{display:block;width:clamp(60px,5.4vw,72px);margin:-8px 0 -5px;justify-self:center;opacity:.95;pointer-events:none}
+.signature{display:block;width:clamp(58px,5.2vw,69px);margin:-8px 0 -5px;justify-self:center;transform:translateX(-4px);opacity:.95;pointer-events:none}
 body.avatar{isolation:isolate;position:relative;background:#060b12}
 .signature svg{display:block;width:100%;height:auto;shape-rendering:geometricPrecision}
 .index .cover h1.label{font:700 .88rem/1.4 monospace;letter-spacing:.11em;margin:0 0 22px}
